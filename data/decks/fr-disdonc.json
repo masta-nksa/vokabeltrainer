@@ -4,7 +4,7 @@
   "sourceLang": "de",
   "targetLang": "fr",
   "builtin": true,
-  "version": 3,
+  "version": 4,
   "aliases": [
     "fr-unite-1"
   ],
@@ -16,6 +16,10 @@
     {
       "id": "u2",
       "title": "Unité 2 – Drôle de famille"
+    },
+    {
+      "id": "u3",
+      "title": "Unité 3 – Les loisirs"
     }
   ],
   "units": [
@@ -956,6 +960,394 @@
           "source": "die Fahne",
           "target": "le drapeau",
           "image": "🚩"
+        }
+      ]
+    },
+    {
+      "id": "u3-lz1",
+      "title": "Lernziel 1",
+      "group": "u3",
+      "items": [
+        {
+          "id": "u3-loisir",
+          "source": "die Freizeitbeschäftigung",
+          "target": "le loisir"
+        },
+        {
+          "id": "u3-ordinateur",
+          "source": "ein Computer",
+          "target": "un ordinateur",
+          "image": "💻"
+        },
+        {
+          "id": "u3-tele",
+          "source": "der Fernseher",
+          "target": "la télé",
+          "image": "📺"
+        },
+        {
+          "id": "u3-console",
+          "source": "die Spielkonsole",
+          "target": "la console",
+          "image": "🎮"
+        },
+        {
+          "id": "u3-lire",
+          "source": "lesen",
+          "target": "lire",
+          "image": "📖"
+        },
+        {
+          "id": "u3-foot",
+          "source": "Fussball (Spiel)",
+          "target": "le foot",
+          "image": "⚽"
+        },
+        {
+          "id": "u3-faire-du-foot",
+          "source": "Fussball spielen",
+          "target": "faire du foot"
+        },
+        {
+          "id": "u3-velo",
+          "source": "das Velo, das Fahrrad",
+          "target": "le vélo",
+          "image": "🚲"
+        },
+        {
+          "id": "u3-ski",
+          "source": "der Ski",
+          "target": "le ski",
+          "image": "🎿"
+        },
+        {
+          "id": "u3-unihockey",
+          "source": "das Unihockey",
+          "target": "l'unihockey",
+          "gender": "m",
+          "image": "🏑"
+        },
+        {
+          "id": "u3-faire-de-l-unihockey",
+          "source": "Unihockey spielen",
+          "target": "faire de l'unihockey"
+        },
+        {
+          "id": "u3-danser",
+          "source": "tanzen",
+          "target": "danser",
+          "image": "💃"
+        },
+        {
+          "id": "u3-nager",
+          "source": "schwimmen",
+          "target": "nager",
+          "image": "🏊"
+        },
+        {
+          "id": "u3-guitare",
+          "source": "die Gitarre",
+          "target": "la guitare",
+          "image": "🎸"
+        },
+        {
+          "id": "u3-jouer-de-la-guitare",
+          "source": "Gitarre spielen",
+          "target": "jouer de la guitare"
+        },
+        {
+          "id": "u3-flute",
+          "source": "die Flöte",
+          "target": "la flûte",
+          "image": "🪈"
+        },
+        {
+          "id": "u3-piano",
+          "source": "das Klavier",
+          "target": "le piano",
+          "image": "🎹"
+        },
+        {
+          "id": "u3-jouer-du-piano",
+          "source": "Klavier spielen",
+          "target": "jouer du piano"
+        },
+        {
+          "id": "u3-jouer-dehors",
+          "source": "draussen spielen",
+          "target": "jouer dehors"
+        },
+        {
+          "id": "u3-animal",
+          "source": "ein Tier",
+          "target": "un animal",
+          "image": "🐾"
+        },
+        {
+          "id": "u3-animaux",
+          "source": "die Tiere",
+          "target": "les animaux",
+          "gender": "m",
+          "number": "pl"
+        },
+        {
+          "id": "u3-bricolage",
+          "source": "das Basteln",
+          "target": "le bricolage"
+        },
+        {
+          "id": "u3-ecouter-de-la-musique",
+          "source": "Musik hören",
+          "target": "écouter de la musique",
+          "image": "🎧"
+        },
+        {
+          "id": "u3-faire-la-cuisine",
+          "source": "kochen",
+          "target": "faire la cuisine",
+          "image": "🍳"
+        },
+        {
+          "id": "u3-faire-du-shopping",
+          "source": "shoppen",
+          "target": "faire du shopping",
+          "image": "🛍️"
+        },
+        {
+          "id": "u3-rencontrer-des-amis",
+          "source": "Freunde/Freundinnen treffen",
+          "target": "rencontrer des amis",
+          "accept": [
+            "rencontrer des amies"
+          ]
+        },
+        {
+          "id": "u3-aimer",
+          "source": "lieben",
+          "target": "aimer",
+          "image": "❤️"
+        },
+        {
+          "id": "u3-j-aime",
+          "source": "ich liebe",
+          "target": "j'aime"
+        },
+        {
+          "id": "u3-adorer",
+          "source": "sehr gerne haben",
+          "target": "adorer"
+        },
+        {
+          "id": "u3-j-adore",
+          "source": "ich habe sehr gerne",
+          "target": "j'adore"
+        },
+        {
+          "id": "u3-ma-passion-c-est",
+          "source": "meine Leidenschaft ist ...",
+          "target": "ma passion, c'est..."
+        },
+        {
+          "id": "u3-mon-hobby-c-est",
+          "source": "mein Hobby ist ...",
+          "target": "mon hobby, c'est..."
+        },
+        {
+          "id": "u3-je-suis-fan-de",
+          "source": "ich bin Fan von ...",
+          "target": "je suis fan de..."
+        }
+      ]
+    },
+    {
+      "id": "u3-lz1-plus",
+      "title": "Lernziel 1 plus",
+      "group": "u3",
+      "items": [
+        {
+          "id": "u3-medias",
+          "source": "die Medien",
+          "target": "les médias",
+          "gender": "m",
+          "number": "pl"
+        },
+        {
+          "id": "u3-bd",
+          "source": "der Comic",
+          "target": "la BD",
+          "accept": [
+            "la bande dessinée"
+          ]
+        },
+        {
+          "id": "u3-equitation",
+          "source": "das Reiten",
+          "target": "l'équitation",
+          "gender": "f",
+          "image": "🏇"
+        },
+        {
+          "id": "u3-faire-de-l-equitation",
+          "source": "reiten",
+          "target": "faire de l'équitation"
+        },
+        {
+          "id": "u3-acrobaties",
+          "source": "die Akrobatik",
+          "target": "les acrobaties",
+          "gender": "f",
+          "number": "pl",
+          "image": "🤸"
+        },
+        {
+          "id": "u3-faire-des-acrobaties",
+          "source": "Akrobatik machen",
+          "target": "faire des acrobaties"
+        },
+        {
+          "id": "u3-grimpe",
+          "source": "das Klettern",
+          "target": "la grimpe",
+          "image": "🧗"
+        },
+        {
+          "id": "u3-tennis-de-table",
+          "source": "das Tischtennis",
+          "target": "le tennis de table",
+          "image": "🏓"
+        },
+        {
+          "id": "u3-hockey-sur-glace",
+          "source": "das Eishockey",
+          "target": "le hockey sur glace",
+          "image": "🏒"
+        },
+        {
+          "id": "u3-batterie",
+          "source": "das Schlagzeug",
+          "target": "la batterie",
+          "image": "🥁"
+        },
+        {
+          "id": "u3-violon",
+          "source": "die Geige, die Violine",
+          "target": "le violon",
+          "image": "🎻"
+        },
+        {
+          "id": "u3-cirque",
+          "source": "der Zirkus",
+          "target": "le cirque",
+          "image": "🎪"
+        },
+        {
+          "id": "u3-construction",
+          "source": "der Modellbau",
+          "target": "la construction"
+        },
+        {
+          "id": "u3-peche",
+          "source": "das Fischen",
+          "target": "la pêche",
+          "image": "🎣"
+        },
+        {
+          "id": "u3-pecher",
+          "source": "fischen",
+          "target": "pêcher"
+        },
+        {
+          "id": "u3-echecs",
+          "source": "das Schachspiel",
+          "target": "les échecs",
+          "gender": "m",
+          "number": "pl",
+          "image": "♟️"
+        },
+        {
+          "id": "u3-jouer-aux-echecs",
+          "source": "Schach spielen",
+          "target": "jouer aux échecs"
+        },
+        {
+          "id": "u3-theatre",
+          "source": "das Theater",
+          "target": "le théâtre",
+          "image": "🎭"
+        },
+        {
+          "id": "u3-jouer-du-theatre",
+          "source": "Theater spielen",
+          "target": "jouer du théâtre"
+        },
+        {
+          "id": "u3-etre-avec-mes-potes",
+          "source": "mit meinen Freunden sein",
+          "target": "être avec mes potes"
+        },
+        {
+          "id": "u3-garder-des-enfants",
+          "source": "Kinder hüten",
+          "target": "garder des enfants"
+        },
+        {
+          "id": "u3-j-aime-beaucoup",
+          "source": "ich liebe sehr ...",
+          "target": "j'aime beaucoup..."
+        },
+        {
+          "id": "u3-mon-sport-favori-c-est",
+          "source": "mein Lieblingssport ist ...",
+          "target": "mon sport favori, c'est..."
+        },
+        {
+          "id": "u3-mes-hobbies-ce-sont",
+          "source": "meine Hobbys sind ...",
+          "target": "mes hobbies, ce sont..."
+        },
+        {
+          "id": "u3-detester",
+          "source": "hassen",
+          "target": "détester"
+        },
+        {
+          "id": "u3-je-deteste",
+          "source": "ich hasse",
+          "target": "je déteste"
+        }
+      ]
+    },
+    {
+      "id": "u3-lz3",
+      "title": "Lernziel 3",
+      "group": "u3",
+      "items": [
+        {
+          "id": "u3-nombre",
+          "source": "die Zahl",
+          "target": "le nombre",
+          "image": "🔢"
+        },
+        {
+          "id": "u3-eleve",
+          "source": "ein Schüler, eine Schülerin",
+          "target": "un élève",
+          "accept": [
+            "une élève"
+          ],
+          "image": "🧑‍🎓"
+        },
+        {
+          "id": "u3-garcon",
+          "source": "der Knabe",
+          "target": "le garçon",
+          "image": "👦"
+        },
+        {
+          "id": "u3-fille",
+          "source": "das Mädchen, die Tochter",
+          "target": "la fille",
+          "image": "👧"
         }
       ]
     }

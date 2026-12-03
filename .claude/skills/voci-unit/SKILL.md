@@ -47,8 +47,15 @@ Wortliste «Vocabulaire» kommt in die Sections `lz1`, `lz2` …, «Vocabulaire
 plus» in eigene Sections `lz1-plus` («Lernziel 1 plus») usw. – ohne `level`,
 damit die Wörter auf jedem Niveau wählbar bleiben. Angaben wie «(m)» /
 «(f pl)» wandern in `gender` / `number`, Doppelformen («la mère, la maman») in `accept` – nichts davon
-bleibt im Lösungswort. Details in `tools/voci-import/README.md`. Die
-bisherigen Units (`u1`, `u2`) im Deck als Vorlage ansehen.
+bleibt im Lösungswort. Paare in einer Zeile («le foot, faire du foot»,
+«aimer, j'aime», «un animal, les animaux») werden **zwei** Zeilen, damit jede
+Form einzeln abgefragt wird. Satzanfänge mit drei Punkten `...` schreiben (nicht
+`…`) – die App ignoriert Satzzeichen am Ende. Fehlt im Buch ein Lernziel in der
+Wortliste (Unité 3 hat kein Lernziel 2), keine leere Section anlegen. Details
+in `tools/voci-import/README.md`. Die bisherigen Units (`u1`–`u3`) im Deck als
+Vorlage ansehen; die dis-donc!-Scans liegen unter `scans/dis_donc/` (nicht
+eingecheckt), die Wortliste steht jeweils auf der letzten, quer fotografierten
+Seite.
 
 ### 2. Seiten rendern
 
