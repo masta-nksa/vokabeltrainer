@@ -488,9 +488,10 @@ und eine Auswertungsansicht für die Lehrperson.
 **IP-Adressen werden bewusst nicht erfasst.** Sie sind Personendaten von
 Schülerinnen und Schülern und bräuchten Rechtsgrundlage und Information der
 Betroffenen – ein schlechtes Geschäft für eine Zahl, die ohnehin nicht die
-gesuchte ist. Wird eines Tages doch eine reine Besucherzählung gebraucht,
-genügt ein Dienst ohne IP-Speicherung wie GoatCounter mit einem einzigen
-Script-Tag; das Hosting muss dafür nicht wechseln.
+gesuchte ist. Seit dem 28. Dezember 2026 zählt GoatCounter ergänzend die
+Seitenaufrufe, ohne Cookies und ohne gespeicherte IP-Adressen (Zeile im
+`<head>` von `index.html`, Auswertung: <https://nksa.goatcounter.com>).
+Lerndaten gehen nicht dorthin.
 
 **Ausspracheprüfung.** `js/speech/assess.js` beschreibt die Schnittstelle für
 einen Dienst wie Azure Pronunciation Assessment. Der Schlüssel gehört nicht
